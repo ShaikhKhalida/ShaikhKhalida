@@ -1,16 +1,12 @@
-## Hi there 👋
-
-<!--
-**ShaikhKhalida/ShaikhKhalida** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+# Hi, I am Khalida Shaikh
+### BSc Computer Science Student | Web Developer
+I am from Mumbai and I love building websites.
+## My Skills
+- HTML
+- CSS
+- PHP
+- MySQL
+## My Project
+- HomeEase-AI - A home services website built with PHP and MySQL
+## Contact Me
+Email: khalidashaikh160@gmail.com
