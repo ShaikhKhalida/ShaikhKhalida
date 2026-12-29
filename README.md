@@ -6,7 +6,8 @@ I am from Mumbai and I love building websites.
 - CSS
 - PHP
 - MySQL
-## My Project
+## My Projects
 - HomeEase-AI - A home services website built with PHP and MySQL
+- AI-Diet-Planner - AI based diet planner app with frontend, backend and Android
 ## Contact Me
 Email: khalidashaikh160@gmail.com
